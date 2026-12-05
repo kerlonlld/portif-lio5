@@ -57,7 +57,7 @@
                                 <div><span class="janela-legenda">DESENVOLVEDOR</span><h2>Kerlon Luan</h2><p>Transformando ideias em produtos digitais.</p></div>
                             </div>
                             <div class="janela-divisor"></div>
-                            <div class="janela-projetos-titulo"><span>Projetos em destaque</span><span>06</span></div>
+                            <div class="janela-projetos-titulo"><span>Projetos em destaque</span><span>07</span></div>
                             <div class="janela-mini-projetos">
                                 <span><i class="mini-ponto azul"></i> Gestor Financeiro</span><span>React · Firebase</span>
                                 <span><i class="mini-ponto roxo"></i> Açaí do Lê</span><span>React · Vercel</span>
@@ -166,6 +166,32 @@
                     <div class="botoes-projeto">
                         <a href="https://planejamento-react.vercel.app" target="_blank" rel="noopener noreferrer" class="btn-site">Abrir projeto publicado ↗</a>
                         <a href="https://github.com/kerlonlld/Planejamento-react" target="_blank" rel="noopener noreferrer" class="btn-github">Código no GitHub ↗</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="projetos-item destaque">
+                <div class="badge-cliente">Projeto Próprio</div>
+                <a href="https://streetwear-store-mu.vercel.app/" target="_blank" rel="noopener noreferrer" class="projeto-preview projeto-preview-streetwear">
+                    <img src="streetwear-hemparia.jpeg" alt="Jaqueta da coleção Hemparia da loja streetwear" class="projetos-imagem">
+                </a>
+                <div class="caixa-textos-projetos">
+                    <h3 class="inf-projeto">Mente em Expansão — Streetwear</h3>
+                    <p class="paragrafo-projeto">Loja virtual streetwear com catálogo por coleções, carrinho persistente, autenticação, checkout e painel administrativo. React, Vite, Firebase e lucide-react.</p>
+                    <details class="estudo-projeto" open>
+                        <summary>Estudo de caso completo <span>· clique para recolher</span></summary>
+                        <div class="estudo-conteudo">
+                            <section class="doc-bloco"><h4>Problema e objetivo</h4><p>Criar uma experiência de compra streetwear com identidade visual própria, navegação simples pelo catálogo e fluxo completo entre produto, carrinho e pedido.</p></section>
+                            <section class="doc-bloco"><h4>Atores e fluxo principal</h4><ol><li>O visitante conhece os produtos divididos pelas coleções Hemparia e Raposo.</li><li>Escolhe tamanho e quantidade; o carrinho é salvo no <strong>localStorage</strong> do navegador.</li><li>Para comprar, a pessoa cria uma conta ou entra por e-mail/senha ou Google.</li><li>No checkout, informa o endereço e confirma o pedido.</li><li>Com a configuração adequada, o pedido é gravado na coleção <strong>orders</strong> do Cloud Firestore.</li><li>O painel administrativo permite editar produtos, preços e promoções e enviar novas imagens ao Firebase Storage.</li></ol></section>
+                            <section class="doc-bloco"><h4>Arquitetura implementada</h4><p>Frontend em React com Vite e React Router. O catálogo inicial fica em dados locais, o carrinho e os produtos personalizados persistem no navegador e os serviços Firebase cuidam de autenticação, pedidos e imagens. O projeto possui telas de loja, login/cadastro, checkout e administração.</p></section>
+                            <section class="doc-bloco"><h4>Dados, persistência e segurança</h4><p><strong>Produtos e carrinho:</strong> localStorage no dispositivo. <strong>Contas:</strong> Firebase Authentication por e-mail/senha e Google. <strong>Pedidos:</strong> coleção <strong>orders</strong> no Firestore quando o Firebase está configurado; sem configuração, o pedido é salvo localmente no navegador. <strong>Imagens:</strong> Firebase Storage no painel administrativo. O acesso administrativo usa uma senha validada no frontend e deve ser substituído por regras Firestore e autenticação/autorizações no servidor antes de uso real.</p></section>
+                            <section class="doc-bloco"><h4>Publicação e documentação</h4><p><strong>Hospedagem:</strong> Vercel — <a href="https://streetwear-store-mu.vercel.app/" target="_blank" rel="noopener noreferrer">abrir Mente em Expansão</a>. <strong>Código-fonte:</strong> <a href="https://github.com/kerlonlld/streetwear-store" target="_blank" rel="noopener noreferrer">consultar repositório e configuração</a>.</p></section>
+                            <p class="doc-nota"><strong>Tecnologias verificadas:</strong> React 18, Vite, React Router, Firebase Authentication/Firestore/Storage, lucide-react e CSS responsivo.</p>
+                        </div>
+                    </details>
+                    <div class="botoes-projeto">
+                        <a href="https://streetwear-store-mu.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-site">Abrir projeto publicado ↗</a>
+                        <a href="https://github.com/kerlonlld/streetwear-store" target="_blank" rel="noopener noreferrer" class="btn-github">Código no GitHub ↗</a>
                     </div>
                 </div>
             </div>
