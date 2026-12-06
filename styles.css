@@ -474,6 +474,517 @@ h1 {
     filter: saturate(1.08);
 }
 
+.projeto-preview-interface {
+    display: block;
+    padding: 0;
+    text-decoration: none;
+}
+
+.mini-site-preview {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    flex-direction: column;
+    overflow: hidden;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+.mini-site-topline {
+    display: flex;
+    min-height: 56px;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0 5%;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    font-size: clamp(0.58rem, 1vw, 0.78rem);
+    font-weight: 700;
+    letter-spacing: 0.12em;
+}
+
+.mini-preview-eyebrow {
+    display: block;
+    margin-bottom: 0.75rem;
+    font-size: clamp(0.6rem, 1vw, 0.78rem);
+    font-weight: 800;
+    letter-spacing: 0.16em;
+}
+
+.mini-preview-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+    margin-top: 1.1rem;
+}
+
+.mini-preview-actions span {
+    display: inline-flex;
+    min-height: 38px;
+    align-items: center;
+    padding: 0.65rem 1rem;
+    border-radius: 999px;
+    font-size: clamp(0.65rem, 1vw, 0.82rem);
+    font-weight: 700;
+}
+
+.preview-design {
+    padding: 0 4%;
+    background: radial-gradient(ellipse at 70% 40%, rgba(87, 38, 112, 0.26), transparent 50%), #0c1024;
+    color: #f7f5fb;
+}
+
+.preview-design .mini-site-topline {
+    padding: 0;
+    color: #d7d9e8;
+}
+
+.mini-design-content {
+    display: grid;
+    flex: 1;
+    grid-template-columns: minmax(0, 1.5fr) minmax(135px, 0.5fr);
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem 0;
+}
+
+.mini-design-content > div {
+    max-width: 700px;
+}
+
+.mini-design-content .mini-preview-eyebrow {
+    width: fit-content;
+    padding: 0.5rem 0.8rem;
+    border: 1px solid rgba(235, 70, 158, 0.45);
+    border-radius: 999px;
+    color: #f38ec1;
+}
+
+.mini-design-content strong {
+    display: block;
+    font-size: clamp(1.35rem, 3.2vw, 3rem);
+    line-height: 1.12;
+    letter-spacing: -0.035em;
+}
+
+.mini-design-content p {
+    margin-top: 0.7rem;
+    color: #c5cadb;
+    font-size: clamp(0.72rem, 1.15vw, 0.95rem);
+    line-height: 1.5;
+}
+
+.mini-design-content .projetos-imagem {
+    width: 100%;
+    height: auto;
+    max-height: 185px;
+    border-radius: 16px;
+    object-fit: contain;
+    box-shadow: 0 14px 40px rgba(0, 0, 0, 0.26);
+}
+
+.preview-design .mini-preview-actions span:first-child {
+    background: #e83f9b;
+    color: white;
+}
+
+.preview-design .mini-preview-actions span:last-child {
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    color: #f4f1f8;
+}
+
+.mini-design-features {
+    display: flex;
+    min-height: 48px;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    color: #d9c8e3;
+    font-size: clamp(0.55rem, 0.9vw, 0.72rem);
+    font-weight: 700;
+    letter-spacing: 0.09em;
+}
+
+.preview-acai {
+    padding: 0 5%;
+    background: radial-gradient(ellipse at 75% 45%, rgba(119, 53, 144, 0.25), transparent 46%), #21132e;
+    color: #fffaf6;
+}
+
+.preview-acai .mini-site-topline {
+    padding: 0;
+    color: #f7eafb;
+}
+
+.mini-acai-content {
+    display: grid;
+    flex: 1;
+    grid-template-columns: minmax(0, 1fr) minmax(150px, 0.55fr);
+    align-items: center;
+    gap: 1.5rem;
+    padding: 1rem 0;
+}
+
+.mini-acai-content strong {
+    display: block;
+    max-width: 520px;
+    font-family: Georgia, serif;
+    font-size: clamp(1.6rem, 4vw, 3.6rem);
+    line-height: 1.08;
+}
+
+.mini-acai-content p {
+    max-width: 400px;
+    margin-top: 0.7rem;
+    color: #e0d1e8;
+    font-size: clamp(0.72rem, 1.1vw, 0.95rem);
+    line-height: 1.5;
+}
+
+.mini-acai-content .mini-preview-eyebrow {
+    color: #edb5ff;
+}
+
+.mini-acai-content .projetos-imagem {
+    width: 100%;
+    height: 100%;
+    max-height: 250px;
+    border: 5px solid rgba(255, 255, 255, 0.85);
+    border-radius: 48% 48% 20px 20px;
+    object-fit: cover;
+    object-position: center 43%;
+}
+
+.preview-acai .mini-preview-actions span {
+    background: #f4c84b;
+    color: #291a2e;
+}
+
+.mini-acai-tags {
+    display: flex;
+    min-height: 48px;
+    align-items: center;
+    gap: 0.65rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.mini-acai-tags span {
+    padding: 0.4rem 0.65rem;
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    border-radius: 999px;
+    color: #f2e7f6;
+    font-size: clamp(0.53rem, 0.85vw, 0.7rem);
+    font-weight: 700;
+    letter-spacing: 0.06em;
+}
+
+.preview-klld {
+    padding: 0 5%;
+    background: radial-gradient(ellipse at 76% 18%, rgba(0, 163, 255, 0.18), transparent 35%), #090d15;
+    color: #f0f5fb;
+}
+
+.preview-klld .mini-site-topline {
+    padding: 0;
+    color: #a9bacb;
+    font-family: monospace;
+}
+
+.mini-finance-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.1rem 0 0.9rem;
+}
+
+.mini-finance-heading .mini-preview-eyebrow {
+    margin-bottom: 0.35rem;
+    color: #00c8e8;
+}
+
+.mini-finance-heading strong {
+    font-size: clamp(1.25rem, 2.7vw, 2.4rem);
+}
+
+.mini-finance-heading .projetos-imagem {
+    width: 54px;
+    height: 54px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.mini-finance-cards {
+    display: grid;
+    flex: 1;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.75rem;
+    padding: 0.35rem 0 0.8rem;
+}
+
+.mini-finance-cards > span {
+    position: relative;
+    display: flex;
+    min-height: 125px;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+    padding: 0.85rem;
+    border: 1px solid rgba(129, 165, 195, 0.2);
+    border-radius: 14px;
+    background: rgba(23, 35, 49, 0.88);
+}
+
+.mini-finance-cards small {
+    color: #99adbf;
+    font-size: clamp(0.55rem, 0.8vw, 0.7rem);
+    font-weight: 700;
+    letter-spacing: 0.1em;
+}
+
+.mini-finance-cards b {
+    font-size: clamp(0.72rem, 1.3vw, 1rem);
+}
+
+.mini-chart {
+    display: block;
+    height: 30px;
+    border-radius: 5px 5px 0 0;
+    opacity: 0.85;
+}
+
+.chart-cyan { background: linear-gradient(90deg, transparent 4%, #00c8e8 4% 12%, transparent 12% 18%, #00c8e8 18% 29%, transparent 29% 36%, #00c8e8 36% 48%, transparent 48% 54%, #00c8e8 54% 66%, transparent 66% 72%, #00c8e8 72% 86%, transparent 86%); }
+.chart-pink { background: linear-gradient(90deg, transparent 4%, #f24b9a 4% 15%, transparent 15% 21%, #f24b9a 21% 31%, transparent 31% 37%, #f24b9a 37% 56%, transparent 56% 62%, #f24b9a 62% 74%, transparent 74% 80%, #f24b9a 80% 92%, transparent 92%); }
+.chart-blue { background: linear-gradient(90deg, transparent 4%, #6985ff 4% 17%, transparent 17% 23%, #6985ff 23% 38%, transparent 38% 44%, #6985ff 44% 56%, transparent 56% 62%, #6985ff 62% 79%, transparent 79% 85%, #6985ff 85% 94%, transparent 94%); }
+
+.mini-finance-footer {
+    display: flex;
+    min-height: 40px;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.45rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    color: #aab9ca;
+    font-size: clamp(0.48rem, 0.75vw, 0.64rem);
+    font-weight: 700;
+    letter-spacing: 0.05em;
+}
+
+.preview-marketplace {
+    padding: 0 5%;
+    background: #f4f8fc;
+    color: #182b44;
+}
+
+.preview-marketplace .mini-site-topline {
+    margin: 0 -5.56%;
+    padding: 0 5%;
+    background: #fff;
+    border-bottom-color: #e1e9f1;
+    color: #14365d;
+}
+
+.mini-market-search {
+    align-self: center;
+    width: min(74%, 600px);
+    margin: 0.8rem 0 0;
+    padding: 0.65rem 1rem;
+    border: 1px solid #dce5ef;
+    border-radius: 999px;
+    background: white;
+    color: #8797a8;
+    font-size: clamp(0.65rem, 1vw, 0.82rem);
+}
+
+.mini-market-hero {
+    display: grid;
+    flex: 1;
+    grid-template-columns: minmax(0, 1fr) minmax(160px, 0.8fr);
+    align-items: center;
+    gap: 1.2rem;
+    margin-top: 0.75rem;
+    padding: 1.15rem 1.5rem;
+    border-radius: 18px;
+    background: linear-gradient(115deg, #dff6fb, #ebf2ff);
+}
+
+.mini-market-hero .mini-preview-eyebrow {
+    color: #1b7e9f;
+}
+
+.mini-market-hero strong {
+    display: block;
+    max-width: 400px;
+    font-size: clamp(1.4rem, 3.5vw, 3.1rem);
+    line-height: 1.1;
+}
+
+.mini-market-hero p {
+    margin: 0.6rem 0;
+    color: #586d80;
+    font-size: clamp(0.68rem, 1vw, 0.86rem);
+}
+
+.mini-market-hero .projetos-imagem {
+    width: 100%;
+    height: 100%;
+    max-height: 190px;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+.mini-preview-market-button {
+    display: inline-block;
+    padding: 0.6rem 0.9rem;
+    border-radius: 8px;
+    background: #117da1;
+    color: white;
+    font-size: clamp(0.62rem, 0.9vw, 0.78rem);
+    font-weight: 700;
+}
+
+.mini-market-categories {
+    display: flex;
+    min-height: 42px;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    color: #49627c;
+    font-size: clamp(0.5rem, 0.8vw, 0.66rem);
+    font-weight: 700;
+    letter-spacing: 0.06em;
+}
+
+.preview-educa {
+    position: relative;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(115deg, #c8f2f2, #70b5e5);
+}
+
+.educa-background-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.12;
+}
+
+.educa-login-card {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    width: 84%;
+    height: 76%;
+    grid-template-columns: 1fr 1fr;
+    overflow: hidden;
+    border-radius: 22px;
+    background: white;
+    box-shadow: 0 14px 38px rgba(25, 68, 105, 0.2);
+}
+
+.educa-login-form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 8%;
+    color: #222;
+}
+
+.educa-login-form .mini-preview-eyebrow {
+    margin-bottom: 0.35rem;
+    color: #2366c5;
+    font-size: 0.55rem;
+}
+
+.educa-login-form > strong {
+    margin-bottom: 0.55rem;
+    font-size: clamp(1rem, 2vw, 1.8rem);
+}
+
+.educa-social {
+    display: flex;
+    gap: 0.35rem;
+    margin: 0.3rem 0 0.55rem;
+}
+
+.educa-social span {
+    display: grid;
+    width: 24px;
+    height: 24px;
+    place-items: center;
+    border: 1px solid #dedfe2;
+    border-radius: 6px;
+    color: #394554;
+    font-size: 0.6rem;
+    font-weight: 700;
+}
+
+.educa-login-form small {
+    margin-bottom: 0.35rem;
+    color: #50545a;
+    font-size: clamp(0.48rem, 0.72vw, 0.62rem);
+}
+
+.educa-input {
+    margin: 0.22rem 0;
+    padding: 0.45rem 0.6rem;
+    border-radius: 7px;
+    background: #f0f1f3;
+    color: #8a8e94;
+    font-size: clamp(0.52rem, 0.8vw, 0.68rem);
+}
+
+.educa-login-button {
+    align-self: center;
+    margin-top: 0.45rem;
+    padding: 0.48rem 1.2rem;
+    border-radius: 7px;
+    background: #2865c8;
+    color: white;
+    font-size: 0.57rem;
+    font-weight: 700;
+}
+
+.educa-welcome {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 8%;
+    border-radius: 44% 0 0 44% / 50% 0 0 50%;
+    background: #629dd1;
+    color: white;
+    text-align: center;
+}
+
+.educa-welcome strong {
+    font-size: clamp(0.9rem, 2vw, 1.8rem);
+    line-height: 1.2;
+}
+
+.educa-welcome p {
+    margin: 0.55rem 0;
+    font-size: clamp(0.5rem, 0.8vw, 0.68rem);
+}
+
+.educa-welcome span {
+    padding: 0.42rem 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    border-radius: 7px;
+    font-size: 0.54rem;
+    font-weight: 700;
+}
+
+.projeto-preview-interface .mini-site-topline {
+    padding-right: clamp(7.5rem, 14vw, 9.5rem);
+}
+
+.streetwear-preview-header {
+    padding-right: clamp(7.5rem, 14vw, 9.5rem);
+}
+
 .projeto-preview-logo {
     padding: clamp(24px, 6vw, 64px);
     background: radial-gradient(ellipse at center, #19243a 0%, #080a0e 76%);
@@ -1090,6 +1601,10 @@ h1 {
         height: 16%;
         min-height: 46px;
         font-size: 0.55rem;
+    }
+
+    .mini-site-topline > span:last-child {
+        display: none;
     }
 
     .streetwear-preview-brand {
