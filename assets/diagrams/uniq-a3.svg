@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" role="img" aria-labelledby="title desc">
+  <title id="title">Caso de uso: UNIQ Camisetas Personalizadas</title>
+  <desc id="desc">Cliente escolhe uma camiseta, personaliza a arte, autentica-se com Google e segue para o carrinho; DevOps configura a publicação da plataforma na Vercel.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#161412"/>
+      <stop offset="1" stop-color="#28201b"/>
+    </linearGradient>
+    <linearGradient id="accent">
+      <stop stop-color="#ff9a64"/>
+      <stop offset="1" stop-color="#ff6428"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0 0 10 5 0 10z" fill="#ff824c"/>
+    </marker>
+  </defs>
+  <rect width="900" height="360" rx="24" fill="url(#background)"/>
+  <text x="42" y="48" fill="#ff9867" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="2">UNIQ · A3 EM EQUIPE</text>
+  <g font-family="Arial,sans-serif" text-anchor="middle">
+    <g fill="#211e1b" stroke="#755441" stroke-width="2">
+      <rect x="35" y="112" width="180" height="142" rx="18"/>
+      <rect x="250" y="112" width="180" height="142" rx="18"/>
+      <rect x="465" y="112" width="180" height="142" rx="18"/>
+      <rect x="680" y="112" width="185" height="142" rx="18"/>
+    </g>
+    <g fill="url(#accent)">
+      <circle cx="57" cy="135" r="15"/>
+      <circle cx="272" cy="135" r="15"/>
+      <circle cx="487" cy="135" r="15"/>
+      <circle cx="702" cy="135" r="15"/>
+    </g>
+    <g fill="#2a1710" font-size="13" font-weight="700">
+      <text x="57" y="140">1</text><text x="272" y="140">2</text><text x="487" y="140">3</text><text x="702" y="140">4</text>
+    </g>
+    <g fill="#fff" font-size="17" font-weight="700">
+      <text x="125" y="177">Cliente</text>
+      <text x="340" y="177">Escolhe a peça</text>
+      <text x="555" y="177">Personaliza</text>
+      <text x="772" y="177">Acessa e compra</text>
+    </g>
+    <g fill="#d2c8c0" font-size="13">
+      <text x="125" y="204"><tspan x="125">Explora o</tspan><tspan x="125" dy="18">catálogo UNIQ</tspan></text>
+      <text x="340" y="204"><tspan x="340">Modelo, cor</tspan><tspan x="340" dy="18">e tamanho</tspan></text>
+      <text x="555" y="204"><tspan x="555">Envia a arte</tspan><tspan x="555" dy="18">e vê o mockup</tspan></text>
+      <text x="772" y="204"><tspan x="772">Login Google</tspan><tspan x="772" dy="18">e carrinho</tspan></text>
+    </g>
+    <g fill="none" stroke="#ff824c" stroke-width="3" marker-end="url(#arrow)">
+      <path d="M218 184h25"/><path d="M433 184h25"/><path d="M648 184h25"/>
+    </g>
+  </g>
+  <rect x="203" y="286" width="494" height="38" rx="19" fill="#33241c" stroke="#7f5038"/>
+  <text x="450" y="310" fill="#ffc09d" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700">MINHA ATUAÇÃO · DEVOPS &amp; CLOUD · FIREBASE GOOGLE AUTH</text>
+</svg>

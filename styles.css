@@ -977,6 +977,149 @@ h1 {
     font-weight: 700;
 }
 
+.preview-uniq {
+    padding: 0 4%;
+    background: radial-gradient(ellipse at 68% 50%, rgba(255, 99, 35, 0.13), transparent 40%), #11100f;
+    color: #f7f5f3;
+}
+
+.projeto-preview-uniq {
+    height: clamp(380px, 48vw, 540px);
+}
+
+.preview-uniq .mini-site-topline {
+    padding-left: 0;
+    color: #f2efeb;
+}
+
+.uniq-preview-brand {
+    color: #f6f2ed;
+    font-size: 1.35rem;
+    font-weight: 900;
+    letter-spacing: -0.07em;
+}
+
+.uniq-preview-brand span,
+.uniq-preview-copy em {
+    color: #ff6a2a;
+}
+
+.uniq-preview-nav-button {
+    padding: 0.55rem 0.8rem;
+    border-radius: 999px;
+    background: #ff6428;
+    color: #fff;
+    font-size: clamp(0.58rem, 0.85vw, 0.72rem);
+    white-space: nowrap;
+}
+
+.uniq-preview-content {
+    display: grid;
+    flex: 1;
+    grid-template-columns: minmax(0, 1fr) minmax(230px, 0.9fr);
+    align-items: center;
+    gap: 1.5rem;
+    padding: 1rem 0;
+}
+
+.uniq-preview-copy .mini-preview-eyebrow {
+    width: fit-content;
+    padding: 0.45rem 0.75rem;
+    border: 1px solid rgba(255, 106, 42, 0.35);
+    border-radius: 999px;
+    background: rgba(255, 106, 42, 0.08);
+    color: #ff9568;
+}
+
+.uniq-preview-copy > strong {
+    display: block;
+    font-size: clamp(2rem, 5vw, 4.5rem);
+    font-weight: 800;
+    letter-spacing: -0.07em;
+    line-height: 0.98;
+}
+
+.uniq-preview-copy > strong em {
+    font-style: normal;
+}
+
+.uniq-preview-copy p {
+    max-width: 430px;
+    margin-top: 0.75rem;
+    color: #c2bdb8;
+    font-size: clamp(0.7rem, 1.05vw, 0.9rem);
+    line-height: 1.55;
+}
+
+.uniq-preview-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.55rem;
+    margin-top: 1rem;
+}
+
+.uniq-preview-actions span {
+    display: inline-flex;
+    min-height: 37px;
+    align-items: center;
+    padding: 0.55rem 0.8rem;
+    border-radius: 999px;
+    background: #ff6428;
+    color: #fff;
+    font-size: clamp(0.58rem, 0.8vw, 0.72rem);
+    font-weight: 700;
+}
+
+.uniq-preview-actions span + span {
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    background: transparent;
+}
+
+.uniq-preview-product {
+    position: relative;
+    height: min(100%, 300px);
+    min-height: 190px;
+    overflow: hidden;
+    border-radius: 20px;
+    background: #2a2520;
+}
+
+.uniq-preview-product .projetos-imagem {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.uniq-preview-product > span {
+    position: absolute;
+    top: 9%;
+    left: -1%;
+    padding: 0.7rem 0.9rem;
+    border-radius: 0 12px 12px 0;
+    background: #fff;
+    color: #34302b;
+    font-size: clamp(0.58rem, 0.85vw, 0.72rem);
+    font-weight: 700;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.uniq-preview-stats {
+    display: flex;
+    min-height: 42px;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    color: #bfb9b3;
+    font-size: clamp(0.5rem, 0.8vw, 0.67rem);
+    letter-spacing: 0.06em;
+}
+
+.uniq-preview-stats b {
+    color: #ff7742;
+}
+
 .projeto-preview-interface .mini-site-topline {
     padding-right: clamp(7.5rem, 14vw, 9.5rem);
 }
@@ -1603,8 +1746,41 @@ h1 {
         font-size: 0.55rem;
     }
 
+    .projeto-preview-uniq {
+        height: clamp(320px, 88vw, 380px);
+    }
+
     .mini-site-topline > span:last-child {
         display: none;
+    }
+
+    .preview-uniq .mini-site-topline > span {
+        display: none;
+    }
+
+    .uniq-preview-content {
+        grid-template-columns: minmax(0, 1fr) minmax(120px, 0.75fr);
+        gap: 0.75rem;
+    }
+
+    .uniq-preview-copy > strong {
+        font-size: clamp(1.7rem, 7vw, 2.5rem);
+    }
+
+    .uniq-preview-copy p {
+        font-size: 0.68rem;
+    }
+
+    .uniq-preview-product {
+        min-height: 140px;
+    }
+
+    .uniq-preview-nav-button {
+        display: none;
+    }
+
+    .uniq-preview-stats {
+        font-size: 0.48rem;
     }
 
     .streetwear-preview-brand {
@@ -1684,6 +1860,13 @@ h1 {
     .janela-mini-projetos > span:nth-child(even) { font-size: 0.59rem; }
 
     .hero-botao { flex: 1 1 100%; }
+}
+
+@media (max-width: 360px) {
+    .uniq-preview-copy p,
+    .uniq-preview-actions span + span {
+        display: none;
+    }
 }
 
 @media (prefers-reduced-motion: reduce) {
