@@ -173,14 +173,15 @@
             <div class="projetos-item destaque">
                 <div class="badge-cliente">Projeto Próprio</div>
                 <a href="https://streetwear-store-mu.vercel.app/" target="_blank" rel="noopener noreferrer" class="projeto-preview projeto-preview-streetwear">
-                    <img src="streetwear-hemparia.jpeg" alt="Jaqueta da coleção Hemparia da loja streetwear" class="projetos-imagem">
+                    <img src="streetwear-hemparia.jpeg" alt="Jaqueta jeans Hemparia com gola sherpa e detalhes da peça" class="projetos-imagem">
                 </a>
                 <div class="caixa-textos-projetos">
                     <h3 class="inf-projeto">Mente em Expansão — Streetwear</h3>
-                    <p class="paragrafo-projeto">Loja virtual streetwear com catálogo por coleções, carrinho persistente, autenticação, checkout e painel administrativo. React, Vite, Firebase e lucide-react.</p>
+                    <p class="paragrafo-projeto">Loja streetwear Hemparia com Drop 01, coleções Hemparia e Raposo e identidade escura com detalhes rosa. Explore as peças, escolha o tamanho e acesse a compra direto pelo site.</p>
                     <details class="estudo-projeto" open>
                         <summary>Estudo de caso completo <span>· clique para recolher</span></summary>
                         <div class="estudo-conteudo">
+                            <figure class="diagrama-caso"><img src="assets/diagrams/mente-expansao-streetwear.svg" alt="Caso de uso da loja Hemparia: visitante explora as coleções, escolhe uma peça e tamanho, entra ou cria conta e finaliza o pedido"><figcaption>Diagrama do caso de uso — da descoberta das coleções à confirmação do pedido.</figcaption></figure>
                             <section class="doc-bloco"><h4>Problema e objetivo</h4><p>Criar uma experiência de compra streetwear com identidade visual própria, navegação simples pelo catálogo e fluxo completo entre produto, carrinho e pedido.</p></section>
                             <section class="doc-bloco"><h4>Atores e fluxo principal</h4><ol><li>O visitante conhece os produtos divididos pelas coleções Hemparia e Raposo.</li><li>Escolhe tamanho e quantidade; o carrinho é salvo no <strong>localStorage</strong> do navegador.</li><li>Para comprar, a pessoa cria uma conta ou entra por e-mail/senha ou Google.</li><li>No checkout, informa o endereço e confirma o pedido.</li><li>Com a configuração adequada, o pedido é gravado na coleção <strong>orders</strong> do Cloud Firestore.</li><li>O painel administrativo permite editar produtos, preços e promoções e enviar novas imagens ao Firebase Storage.</li></ol></section>
                             <section class="doc-bloco"><h4>Arquitetura implementada</h4><p>Frontend em React com Vite e React Router. O catálogo inicial fica em dados locais, o carrinho e os produtos personalizados persistem no navegador e os serviços Firebase cuidam de autenticação, pedidos e imagens. O projeto possui telas de loja, login/cadastro, checkout e administração.</p></section>
@@ -198,26 +199,26 @@
 
             <div class="projetos-item destaque">
                 <div class="badge-cliente">Projeto Próprio</div>
-                <a href="https://e-cormeci.onrender.com/" target="_blank" rel="noopener noreferrer" class="projeto-preview projeto-preview-e-cormeci">
-                    <img src="Gemini_Generated_Image_ghods3ghods3ghod.jpeg" alt="Logo do E-Cormeci: carrinho de compras e texto E-CORMECE" class="projetos-imagem">
+                <a href="https://e-cormeci-1lvj.vercel.app/" target="_blank" rel="noopener noreferrer" class="projeto-preview projeto-preview-mercado-express">
+                    <img src="assets/previews/mercado-express.svg" alt="Prévia da loja Mercado Express com busca, ofertas e categorias de mercado" class="projetos-imagem">
                 </a>
                 <div class="caixa-textos-projetos">
-                    <h3 class="inf-projeto">E-Cormeci</h3>
-                    <p class="paragrafo-projeto">Projeto de e-commerce com catálogo, perfil, endereço, carrinho e fluxo de compra. Frontend React/Vite; o repositório inclui schema PostgreSQL e integração planejada via API.</p>
+                    <h3 class="inf-projeto">Mercado Express</h3>
+                    <p class="paragrafo-projeto">Marketplace de mercado online com busca de produtos, navegação por categorias, ofertas da semana e carrinho. Interface leve em tons claros com destaques laranja.</p>
                     <details class="estudo-projeto" open>
                         <summary>Estudo de caso completo <span>· clique para recolher</span></summary>
                         <div class="estudo-conteudo">
-                            <figure class="diagrama-caso"><img src="assets/diagrams/e-cormeci.svg" alt="Diagrama da jornada no e-commerce: visitante, catálogo, carrinho e solicitação de pedido à API"><figcaption>Diagrama do caso de uso — fluxo do frontend e chamada à API de pedidos.</figcaption></figure>
-                            <section class="doc-bloco"><h4>Problema e objetivo</h4><p>Projeto de e-commerce em desenvolvimento que explora a experiência de navegação por catálogo, seleção de produtos, carrinho e checkout.</p></section>
-                            <section class="doc-bloco"><h4>Atores e fluxo principal</h4><ol><li>O visitante pesquisa o catálogo e consulta os produtos.</li><li>Adiciona produtos ao carrinho e ajusta quantidades.</li><li>Informa/valida endereço; o frontend calcula distância e frete segundo as regras no código.</li><li>Na finalização, a aplicação tenta enviar itens e total para <strong>POST /api/pedidos</strong> e atualiza o histórico.</li></ol><p>O frontend também carrega produtos por <strong>GET /api/produtos</strong> e histórico por <strong>GET /api/pedidos</strong>; o fluxo depende da API estar acessível.</p></section>
-                            <section class="doc-bloco"><h4>Escopo e arquitetura verificada</h4><p>Frontend React com Vite, organizado em áreas de catálogo, carrinho, histórico de compras e perfil/localização. O frontend utiliza <strong>VITE_API_URL</strong>, com padrão local <strong>http://localhost:3001</strong>, para solicitar catálogo e pedidos. Perfil e outros dados de interface são mantidos localmente em partes da aplicação. O repositório contém schema SQL e instruções de banco; a conexão efetiva depende de backend.</p></section>
-                            <section class="doc-bloco"><h4>Banco, estado de implantação e segurança</h4><p>O repositório inclui <strong>database/schema.sql</strong> para <strong>PostgreSQL</strong> e orienta criar o banco <strong>e_cormeci</strong>. Porém, o README esclarece que o frontend ainda usa dados locais de demonstração e que o acesso ao PostgreSQL deve ser feito por uma API backend. Portanto, a existência do schema não comprova um banco remoto nem que ele esteja conectado ao site. Nunca colocar senha/credenciais de banco no bundle Vite; o backend deve validar preços, produtos, endereço e pedidos.</p></section>
-                            <section class="doc-bloco"><h4>Publicação e documentação</h4><p><strong>URL publicada informada:</strong> Render — <a href="https://e-cormeci.onrender.com/" target="_blank" rel="noopener noreferrer">abrir aplicação</a>. Isso não confirma que API ou banco estejam publicados no Render. <strong>Documentação:</strong> <a href="https://github.com/kerlonlld/e-cormeci" target="_blank" rel="noopener noreferrer">repositório, README e database/schema.sql</a>. Verificar configuração de serviço, API e PostgreSQL no painel de deploy para identificar os endpoints ativos.</p></section>
-                            <p class="doc-nota"><strong>Tecnologias verificadas:</strong> React, Vite, JavaScript, CSS e schema PostgreSQL; API HTTP consumida pelo frontend. Backend e banco remoto: não confirmados em produção.</p>
+                            <figure class="diagrama-caso"><img src="assets/diagrams/e-cormeci.svg" alt="Fluxo do Mercado Express: cliente busca produtos, explora categorias, escolhe ofertas e acessa o carrinho"><figcaption>Visão da jornada de descoberta e seleção de produtos na loja.</figcaption></figure>
+                            <section class="doc-bloco"><h4>Problema e objetivo</h4><p>Facilitar a compra de itens de mercado pela internet, reunindo produtos de diferentes categorias em uma interface simples para pesquisar ofertas e montar um carrinho.</p></section>
+                            <section class="doc-bloco"><h4>Experiência da loja</h4><ol><li>A página inicial apresenta o Mercado Express, uma busca de produtos e acesso à conta.</li><li>O cliente navega pelas categorias, como hortifruti, padaria, bebidas, laticínios, mercearia, frios e doces.</li><li>A área de ofertas e os produtos em destaque exibem nome, categoria, preço e ação para adicionar ao carrinho.</li><li>O carrinho pode ser aberto pelo menu lateral ou pelo atalho no conteúdo da página; a interface também oferece contato com suporte.</li></ol></section>
+                            <section class="doc-bloco"><h4>Interface e identidade visual</h4><p>Aplicação web de página única com fundo claro, navegação lateral, barra de busca no topo, cartões de categorias e produtos e botões de ação laranja. A versão publicada apresenta uma vitrine de ofertas e a seção “Mais pedidos da semana”.</p></section>
+                            <section class="doc-bloco"><h4>Dados e funcionalidades</h4><p>A página publicada confirma a experiência visual de catálogo, busca, categorias, ofertas e carrinho. O fluxo de checkout, processamento de pagamento, persistência de pedidos e integração com banco/API não foi confirmado pela interface pública; esses recursos precisam ser verificados antes de tratar a loja como operação de vendas em produção.</p></section>
+                            <section class="doc-bloco"><h4>Publicação e código-fonte</h4><p><strong>Site:</strong> Vercel — <a href="https://e-cormeci-1lvj.vercel.app/" target="_blank" rel="noopener noreferrer">abrir Mercado Express</a>. <strong>Repositório:</strong> <a href="https://github.com/kerlonlld/e-cormeci" target="_blank" rel="noopener noreferrer">consultar código-fonte</a>.</p></section>
+                            <p class="doc-nota"><strong>Resumo:</strong> marketplace de mercado com catálogo por categorias, busca, produtos em destaque e carrinho. A interface pública não comprova processamento de pedidos ou pagamentos.</p>
                         </div>
                     </details>
                     <div class="botoes-projeto">
-                        <a href="https://e-cormeci.onrender.com/" target="_blank" rel="noopener noreferrer" class="btn-site">Abrir projeto publicado ↗</a>
+                        <a href="https://e-cormeci-1lvj.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-site">Abrir Mercado Express ↗</a>
                         <a href="https://github.com/kerlonlld/e-cormeci" target="_blank" rel="noopener noreferrer" class="btn-github">Código no GitHub ↗</a>
                     </div>
                 </div>

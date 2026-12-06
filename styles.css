@@ -509,16 +509,28 @@ h1 {
     object-fit: contain;
 }
 
-.projeto-preview-e-cormeci {
+.projeto-preview-mercado-express {
     height: clamp(380px, 48vw, 540px);
-    background: #91d6d0;
+    background: #f7f8fa;
 }
 
-.projeto-preview-e-cormeci .projetos-imagem {
+.projeto-preview-mercado-express .projetos-imagem {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.projeto-preview-streetwear {
+    height: clamp(380px, 48vw, 540px);
+    background: #090909;
+}
+
+.projeto-preview-streetwear .projetos-imagem {
     width: 100%;
     height: 100%;
     object-fit: contain;
-    object-position: center 42%;
+    object-position: center;
 }
 
 .projetos-item { 
@@ -918,7 +930,11 @@ h1 {
         height: clamp(390px, 112vw, 520px);
     }
 
-    .projeto-preview-e-cormeci {
+    .projeto-preview-mercado-express {
+        height: clamp(300px, 88vw, 420px);
+    }
+
+    .projeto-preview-streetwear {
         height: clamp(300px, 88vw, 420px);
     }
 
