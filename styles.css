@@ -524,13 +524,157 @@ h1 {
 .projeto-preview-streetwear {
     height: clamp(380px, 48vw, 540px);
     background: #090909;
+    color: #f7f4f6;
+    text-decoration: none;
 }
 
-.projeto-preview-streetwear .projetos-imagem {
+.streetwear-store-preview {
     width: 100%;
     height: 100%;
-    object-fit: contain;
+    padding: 0 clamp(1.25rem, 5vw, 4.5rem);
+    overflow: hidden;
+    background: radial-gradient(ellipse at 74% 58%, rgba(234, 154, 189, 0.1), transparent 40%), #090909;
+}
+
+.streetwear-preview-header {
+    display: flex;
+    height: 18%;
+    min-height: 58px;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    color: #e7dfe4;
+    font: 0.7rem/1 monospace;
+    letter-spacing: 0.12em;
+}
+
+.streetwear-preview-brand {
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    color: #f5f1f3;
+    font: 700 0.75rem/1 'Segoe UI', sans-serif;
+}
+
+.streetwear-preview-brand b {
+    display: grid;
+    width: 27px;
+    height: 31px;
+    place-items: center;
+    border: 1px solid #efa3c2;
+    color: #f3b2cc;
+    font: 400 0.85rem/1 Georgia, serif;
+}
+
+.streetwear-preview-header nav {
+    display: flex;
+    gap: clamp(0.75rem, 4vw, 3rem);
+}
+
+.streetwear-preview-cart {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+}
+
+.streetwear-preview-cart b {
+    display: grid;
+    width: 22px;
+    height: 22px;
+    place-items: center;
+    border-radius: 50%;
+    background: #e99abb;
+    color: #21141b;
+    letter-spacing: 0;
+}
+
+.streetwear-preview-hero {
+    position: relative;
+    display: flex;
+    height: 82%;
+    align-items: center;
+}
+
+.streetwear-preview-copy {
+    position: relative;
+    z-index: 1;
+    width: 50%;
+    padding: 0 0 0 4%;
+}
+
+.streetwear-preview-eyebrow {
+    color: #eaa0bd;
+    font: 700 clamp(0.55rem, 1vw, 0.8rem)/1.4 monospace;
+    letter-spacing: 0.15em;
+}
+
+.streetwear-preview-copy > strong {
+    display: block;
+    margin: 0.65rem 0 1rem;
+    color: #f7f4f6;
+    font-size: clamp(2.2rem, 6vw, 5.2rem);
+    font-weight: 800;
+    letter-spacing: -0.07em;
+    line-height: 1;
+}
+
+.streetwear-preview-copy > strong span {
+    color: #ec9cbd;
+}
+
+.streetwear-preview-copy p {
+    max-width: 390px;
+    color: #bcb5ba;
+    font-size: clamp(0.7rem, 1.35vw, 1rem);
+    line-height: 1.65;
+}
+
+.streetwear-preview-button {
+    display: inline-flex;
+    min-height: 42px;
+    align-items: center;
+    gap: 1.2rem;
+    margin-top: 1.4rem;
+    padding: 0.7rem 1rem;
+    background: #e99abb;
+    color: #23151d;
+    font: 700 0.65rem/1 monospace;
+    letter-spacing: 0.08em;
+}
+
+.streetwear-preview-button b {
+    font-size: 1rem;
+}
+
+.streetwear-preview-image {
+    position: absolute;
+    top: 50%;
+    right: 3%;
+    width: min(46%, 390px);
+    aspect-ratio: 1;
+    overflow: hidden;
+    border: 4px solid rgba(239, 163, 194, 0.18);
+    border-radius: 50%;
+    background: #241e23;
+    transform: translateY(-50%);
+}
+
+.streetwear-preview-image .projetos-imagem {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
     object-position: center;
+}
+
+.streetwear-preview-vertical {
+    position: absolute;
+    right: 0;
+    bottom: 12%;
+    color: #e7dfe4;
+    font: 0.6rem/1 monospace;
+    letter-spacing: 0.3em;
+    writing-mode: vertical-rl;
 }
 
 .projetos-item { 
@@ -936,6 +1080,52 @@ h1 {
 
     .projeto-preview-streetwear {
         height: clamp(300px, 88vw, 420px);
+    }
+
+    .streetwear-store-preview {
+        padding: 0 1rem;
+    }
+
+    .streetwear-preview-header {
+        height: 16%;
+        min-height: 46px;
+        font-size: 0.55rem;
+    }
+
+    .streetwear-preview-brand {
+        font-size: 0.65rem;
+    }
+
+    .streetwear-preview-brand b {
+        width: 22px;
+        height: 26px;
+    }
+
+    .streetwear-preview-hero {
+        height: 84%;
+    }
+
+    .streetwear-preview-copy {
+        width: 56%;
+        padding-left: 2%;
+    }
+
+    .streetwear-preview-copy > strong {
+        font-size: clamp(2rem, 8vw, 3rem);
+    }
+
+    .streetwear-preview-copy p {
+        max-width: 230px;
+    }
+
+    .streetwear-preview-image {
+        right: 1%;
+        width: 48%;
+    }
+
+    .streetwear-preview-vertical {
+        right: -0.4rem;
+        font-size: 0.5rem;
     }
 
     .caixa-textos-projetos {
