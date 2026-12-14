@@ -343,10 +343,12 @@
                     <h3 class="inf-projeto">Waze da Saúde — Painel de Atendimento</h3>
                     <p class="paragrafo-projeto">Sistema de atendimento para UBS com uma área para o paciente e um painel para a equipe médica acompanhar a fila. Acesse cada lado pelos botões abaixo.</p>
                     <details class="estudo-projeto" open>
-                        <summary>Visão geral <span>· clique para recolher</span></summary>
+                        <summary>Caso de uso: conversa entre os painéis <span>· clique para recolher</span></summary>
                         <div class="estudo-conteudo">
-                            <section class="doc-bloco"><h4>Área do paciente</h4><p>Consulte unidades próximas, informe os dados do paciente, faça o check-in e acompanhe a ficha ativa.</p><p><a href="https://waze-saude-backend-1.onrender.com/" target="_blank" rel="noopener noreferrer">Abrir Waze da Saúde — paciente ↗</a></p></section>
-                            <section class="doc-bloco"><h4>Painel médico</h4><p>Selecione a UBS e acompanhe a fila de atendimento e os atendimentos finalizados.</p><p><a href="https://waze-saude-backend-1.onrender.com/painel" target="_blank" rel="noopener noreferrer">Abrir painel de atendimento ↗</a></p></section>
+                            <figure class="diagrama-caso"><picture><source media="(max-width: 600px)" srcset="assets/diagrams/waze-saude-mobile.svg"><img src="assets/diagrams/waze-saude.svg" alt="Diagrama de sequência: paciente envia dados e check-in; o serviço registra a ficha e apresenta a fila no painel da UBS; a equipe atualiza o atendimento e o paciente consulta sua ficha ativa"></picture><figcaption>Fluxo lógico entre a área do paciente, o serviço da fila e o painel médico da UBS.</figcaption></figure>
+                            <section class="doc-bloco"><h4>Fluxo do paciente</h4><ol><li>Informa nome e CPF e consulta unidades próximas.</li><li>Escolhe a UBS e confirma o check-in para gerar sua ficha.</li><li>Volta à área do paciente para acompanhar a ficha ativa.</li></ol><p><a href="https://waze-saude-backend-1.onrender.com/" target="_blank" rel="noopener noreferrer">Abrir Waze da Saúde — paciente ↗</a></p></section>
+                            <section class="doc-bloco"><h4>Fluxo da equipe médica</h4><ol><li>Seleciona a UBS no painel de atendimento.</li><li>Consulta e organiza a fila vinculada à unidade.</li><li>Conclui o atendimento, que passa a constar entre os finalizados.</li></ol><p><a href="https://waze-saude-backend-1.onrender.com/painel" target="_blank" rel="noopener noreferrer">Abrir painel de atendimento ↗</a></p></section>
+                            <p class="doc-nota"><strong>Como os painéis se conectam:</strong> o check-in do paciente alimenta o fluxo da fila da UBS; a equipe acompanha os atendimentos pelo painel e o paciente consulta sua ficha na própria área. O diagrama representa o fluxo funcional observado; atualização em tempo real não foi confirmada.</p>
                         </div>
                     </details>
                     <div class="botoes-projeto">

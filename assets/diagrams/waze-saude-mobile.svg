@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 850" role="img" aria-labelledby="title desc">
+  <title id="title">Caso de uso Waze da Saúde em formato mobile</title>
+  <desc id="desc">Fluxo vertical: o paciente faz check-in, o serviço registra a ficha, a equipe consulta a fila e atualiza o atendimento, e o paciente acompanha sua ficha.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#0b1b2b"/>
+      <stop offset="1" stop-color="#10263a"/>
+    </linearGradient>
+    <linearGradient id="accent">
+      <stop stop-color="#47d7b1"/>
+      <stop offset="1" stop-color="#25a9ee"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0 0 10 5 0 10z" fill="#56cdb5"/>
+    </marker>
+  </defs>
+  <rect width="420" height="850" rx="24" fill="url(#background)"/>
+  <text x="30" y="38" fill="#70e0c3" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="1.5">WAZE DA SAÚDE · FLUXO</text>
+  <g fill="#132a3c" stroke="#326078" stroke-width="2">
+    <rect x="30" y="58" width="360" height="112" rx="18"/>
+    <rect x="30" y="218" width="360" height="112" rx="18"/>
+    <rect x="30" y="378" width="360" height="112" rx="18"/>
+    <rect x="30" y="538" width="360" height="112" rx="18"/>
+    <rect x="30" y="698" width="360" height="112" rx="18"/>
+  </g>
+  <g fill="url(#accent)">
+    <circle cx="58" cy="87" r="15"/>
+    <circle cx="58" cy="247" r="15"/>
+    <circle cx="58" cy="407" r="15"/>
+    <circle cx="58" cy="567" r="15"/>
+    <circle cx="58" cy="727" r="15"/>
+  </g>
+  <g fill="#092131" font-family="Arial,sans-serif" font-size="13" font-weight="700" text-anchor="middle">
+    <text x="58" y="92">1</text>
+    <text x="58" y="252">2</text>
+    <text x="58" y="412">3</text>
+    <text x="58" y="572">4</text>
+    <text x="58" y="732">5</text>
+  </g>
+  <g fill="#f3f8ff" font-family="Arial,sans-serif" font-size="17" font-weight="700">
+    <text x="84" y="91">PACIENTE · CHECK-IN</text>
+    <text x="84" y="251">SERVIÇO DA FILA · REGISTRO</text>
+    <text x="84" y="411">PAINEL MÉDICO · UBS</text>
+    <text x="84" y="571">EQUIPE · ATENDIMENTO</text>
+    <text x="84" y="731">PACIENTE · FICHA ATIVA</text>
+  </g>
+  <g fill="#b8cfdf" font-family="Arial,sans-serif" font-size="14">
+    <text x="52" y="120"><tspan x="52">Informa os dados, escolhe a unidade</tspan><tspan x="52" dy="20">e confirma o check-in.</tspan></text>
+    <text x="52" y="280"><tspan x="52">A ficha é associada à UBS escolhida</tspan><tspan x="52" dy="20">e disponibilizada no fluxo da fila.</tspan></text>
+    <text x="52" y="440"><tspan x="52">A equipe seleciona a unidade e</tspan><tspan x="52" dy="20">consulta a fila de atendimento.</tspan></text>
+    <text x="52" y="600"><tspan x="52">A equipe organiza a fila e registra</tspan><tspan x="52" dy="20">os atendimentos finalizados.</tspan></text>
+    <text x="52" y="760"><tspan x="52">O paciente retorna à sua área para</tspan><tspan x="52" dy="20">consultar a ficha ativa.</tspan></text>
+  </g>
+  <g fill="none" stroke="#56cdb5" stroke-width="2.5" marker-end="url(#arrow)">
+    <path d="M210 171v38"/>
+    <path d="M210 331v38"/>
+    <path d="M210 491v38"/>
+    <path d="M210 651v38"/>
+  </g>
+  <g fill="#aeeede" font-family="Arial,sans-serif" font-size="11" font-weight="700" text-anchor="middle">
+    <text x="275" y="197">REGISTRA FICHA</text>
+    <text x="275" y="357">EXIBE A FILA</text>
+    <text x="275" y="517">GERENCIA ATENDIMENTO</text>
+    <text x="275" y="677">CONSULTA A FICHA</text>
+  </g>
+</svg>

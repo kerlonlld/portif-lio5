@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 440" role="img" aria-labelledby="title desc">
+  <title id="title">Caso de uso: comunicação dos painéis Waze da Saúde</title>
+  <desc id="desc">Sequência entre paciente, serviço da fila e equipe da UBS: check-in, registro da ficha, consulta da fila, atualização do atendimento e acompanhamento da ficha pelo paciente.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#0b1b2b"/>
+      <stop offset="1" stop-color="#10263a"/>
+    </linearGradient>
+    <linearGradient id="accent">
+      <stop stop-color="#47d7b1"/>
+      <stop offset="1" stop-color="#25a9ee"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0 0 10 5 0 10z" fill="#56cdb5"/>
+    </marker>
+  </defs>
+  <rect width="1000" height="440" rx="24" fill="url(#background)"/>
+  <text x="42" y="30" fill="#70e0c3" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2">WAZE DA SAÚDE · CASO DE USO</text>
+  <g font-family="Arial,sans-serif" text-anchor="middle">
+    <g fill="#132a3c" stroke="#326078" stroke-width="2">
+      <rect x="55" y="46" width="220" height="52" rx="14"/>
+      <rect x="390" y="46" width="220" height="52" rx="14"/>
+      <rect x="725" y="46" width="220" height="52" rx="14"/>
+    </g>
+    <g fill="#f3f8ff" font-size="14" font-weight="700">
+      <text x="165" y="68">PACIENTE</text>
+      <text x="500" y="68">SERVIÇO DA FILA</text>
+      <text x="835" y="68">EQUIPE DA UBS</text>
+    </g>
+    <g fill="#a9c5d8" font-size="11">
+      <text x="165" y="86">Área do paciente</text>
+      <text x="500" y="86">Registro e consulta</text>
+      <text x="835" y="86">Painel médico</text>
+    </g>
+  </g>
+  <g stroke="#35526a" stroke-dasharray="5 7">
+    <path d="M165 108v264"/>
+    <path d="M500 108v264"/>
+    <path d="M835 108v264"/>
+  </g>
+  <g fill="#10283a" stroke="#2b5369">
+    <rect x="280" y="111" width="440" height="35" rx="17"/>
+    <rect x="280" y="163" width="440" height="35" rx="17"/>
+    <rect x="280" y="215" width="440" height="35" rx="17"/>
+    <rect x="280" y="267" width="440" height="35" rx="17"/>
+    <rect x="280" y="319" width="440" height="35" rx="17"/>
+  </g>
+  <g fill="none" stroke="#56cdb5" stroke-width="2.5" marker-end="url(#arrow)">
+    <path d="M180 151h305"/>
+    <path d="M485 203H180"/>
+    <path d="M515 255h305"/>
+    <path d="M820 307H515"/>
+    <path d="M485 359H180"/>
+  </g>
+  <g fill="#eaf7ff" font-family="Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">
+    <text x="500" y="133">1 · Envia dados, UBS escolhida e check-in</text>
+    <text x="500" y="185">2 · Registra e disponibiliza a ficha ativa</text>
+    <text x="500" y="237">3 · Apresenta a fila da unidade selecionada</text>
+    <text x="667" y="289">4 · Organiza e finaliza o atendimento</text>
+    <text x="500" y="341">5 · Paciente consulta a situação da ficha</text>
+  </g>
+  <rect x="190" y="388" width="620" height="30" rx="15" fill="#123548" stroke="#2e766e"/>
+  <text x="500" y="408" fill="#aeeede" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="700">CHECK-IN → FILA DA UBS → ATENDIMENTO → ACOMPANHAMENTO DA FICHA</text>
+</svg>
