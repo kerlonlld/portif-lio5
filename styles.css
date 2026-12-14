@@ -1004,6 +1004,79 @@ h1 {
     color: #ff6a2a;
 }
 
+.preview-waze-saude {
+    padding: 0 4%;
+    background: radial-gradient(ellipse at 75% 45%, rgba(0, 163, 255, 0.2), transparent 42%), #081421;
+    color: #f3f8ff;
+}
+
+.preview-waze-saude .mini-site-topline {
+    padding: 0;
+    color: #c6d9eb;
+}
+
+.waze-saude-brand {
+    color: #f3f8ff;
+    font-size: 1.05rem;
+    font-weight: 900;
+    letter-spacing: 0.04em;
+}
+
+.waze-saude-brand span {
+    color: #37c6a0;
+}
+
+.waze-saude-content {
+    display: grid;
+    flex: 1;
+    grid-template-columns: minmax(0, 1fr) minmax(180px, 0.8fr);
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem 0;
+}
+
+.waze-saude-content .mini-preview-eyebrow {
+    color: #62d7b4;
+}
+
+.waze-saude-content > div:first-child > strong {
+    display: block;
+    max-width: 500px;
+    font-size: clamp(1.7rem, 4vw, 3.8rem);
+    line-height: 1.05;
+}
+
+.waze-saude-content p {
+    max-width: 430px;
+    margin-top: 0.75rem;
+    color: #b7c8d8;
+    font-size: clamp(0.7rem, 1vw, 0.9rem);
+    line-height: 1.55;
+}
+
+.waze-saude-portals {
+    display: grid;
+    gap: 0.75rem;
+}
+
+.waze-saude-portals span {
+    display: flex;
+    min-height: 54px;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.75rem 1rem;
+    border: 1px solid rgba(98, 215, 180, 0.25);
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.06);
+    font-size: clamp(0.68rem, 1vw, 0.85rem);
+    font-weight: 700;
+}
+
+.waze-saude-portals b {
+    color: #62d7b4;
+    font-size: 0.72rem;
+}
+
 .uniq-preview-nav-button {
     padding: 0.55rem 0.8rem;
     border-radius: 999px;
@@ -1761,6 +1834,21 @@ h1 {
     .uniq-preview-content {
         grid-template-columns: minmax(0, 1fr) minmax(120px, 0.75fr);
         gap: 0.75rem;
+    }
+
+    .waze-saude-content {
+        grid-template-columns: minmax(0, 1fr) minmax(130px, 0.8fr);
+        gap: 0.65rem;
+    }
+
+    .waze-saude-portals {
+        gap: 0.45rem;
+    }
+
+    .waze-saude-portals span {
+        min-height: 44px;
+        gap: 0.4rem;
+        padding: 0.55rem;
     }
 
     .uniq-preview-copy > strong {
